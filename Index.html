@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For You</title>
+  <style>
+    body {
+      margin: 0;
+      background: #000;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Georgia, "Times New Roman", serif;
+      text-align: center;
+    }
+    .main {
+      font-size: 38px;
+      animation: fadeIn 2s ease-in-out forwards;
+      opacity: 0;
+    }
+    .sub {
+      margin-top: 14px;
+      font-size: 18px;
+      letter-spacing: 2px;
+      color: #ccc;
+      animation: fadeIn 2s ease-in-out forwards;
+      animation-delay: 1.5s;
+      opacity: 0;
+    }
+    @keyframes fadeIn {
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="main">Will you be my date?</div>
+  <div class="sub">In aeternum.</div>
+</body>
+</html>
